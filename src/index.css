@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Inter:wght@700;900&family=Alexandria:wght@700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-tajawal: "Tajawal", sans-serif;
+  --font-canon: "Inter", sans-serif;
+  --font-alexandria: "Alexandria", sans-serif;
+  --color-primary: #5a23c4;
+  --color-primary-dark: #481c9d;
+  --color-accent: #7c3aed;
+}
+
+@layer base {
+  body {
+    @apply font-tajawal bg-slate-50 text-slate-900;
+    direction: rtl;
+  }
+}
+
+.glass-card {
+  @apply bg-white/90 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.receipt-shadow {
+  box-shadow: 0 0 30px rgba(64, 0, 153, 0.1);
+}
+
+.canon-logo {
+  @apply font-canon tracking-widest uppercase;
+}
